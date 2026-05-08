@@ -1,0 +1,5 @@
+{
+    "DISCRETE_FORM_POWER.description": "回合开始时，获得[gold]旋转[/gold]\n在空位[gold]生成[/gold]一个[jitter][blue]故障机器球[/blue][/jitter]。",
+    "DISCRETE_FORM_POWER.smartDescription": "回合开始时，获得[gold]旋转[/gold]\n在空位[gold]生成[/gold]一个[jitter][blue]故障机器球[/blue][/jitter]。", 
+    "DISCRETE_FORM_POWER.title": "分形形态"
+}

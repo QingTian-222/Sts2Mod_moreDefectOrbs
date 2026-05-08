@@ -1,0 +1,21 @@
+{
+    "MOREDEFECTORBS-IRON_CLAD_ORB.description": "充能球：对随机敌人造成两次伤害，[gold]激发[/gold]时打出卡牌。",
+    "MOREDEFECTORBS-IRON_CLAD_ORB.smartDescription": "[gold]被动：[/gold]对随机目标造成[blue]{Passive}[/blue]点伤害两次。\n[gold]激发[/gold]：获得[blue]{Evoke}[/blue]层临时力量，自动打出一张[gold]铁甲战士[/gold]牌。",
+    "MOREDEFECTORBS-IRON_CLAD_ORB.title": "铁甲战球",
+    "MOREDEFECTORBS-SILENT_ORB.description": "充能球：造成中毒，获得格挡，[gold]激发[/gold]时打出卡牌。",
+    "MOREDEFECTORBS-SILENT_ORB.smartDescription": "[gold]被动：[/gold]使所有目标获得[blue]{Passive}[/blue]层中毒，获得[blue]{Passive}[/blue]格挡，下回合获得[blue]{Passive}[/blue]格挡。\n[gold]激发[/gold]：获得[blue]{Evoke}[/blue]层临时敏捷，自动打出一张[gold]静默猎手[/gold]牌。",
+    "MOREDEFECTORBS-SILENT_ORB.title": "静默猎球",
+
+    "MOREDEFECTORBS-REGENT_ORB.description": "充能球：铸造[gold]君王之剑[/gold]，[gold]激发[/gold]时进行一次[gold]抉择[/gold]。",
+    "MOREDEFECTORBS-REGENT_ORB.smartDescription": "[gold]被动：[/gold]铸造[blue]{Passive}[/blue]。\n[gold]激发[/gold]：进行一次[gold]抉择[/gold]。",
+    "MOREDEFECTORBS-REGENT_ORB.title": "球君",
+
+    "MOREDEFECTORBS-NECROBINDER_ORB.description": "充能球：召唤[gold]奥斯提[/gold]，[gold]激发[/gold]时打出卡牌。",
+    "MOREDEFECTORBS-NECROBINDER_ORB.smartDescription": "[gold]被动：[/gold]召唤[blue]{Passive}[/blue]。\n[gold]激发[/gold]：将一张[gold]鬼火[/gold]加入手牌，自动打出一张[gold]亡灵契约师[/gold]牌。",
+    "MOREDEFECTORBS-NECROBINDER_ORB.title": "亡灵契约球",
+
+    "MOREDEFECTORBS-DEFECT_ORB.description": "[gold]被动[/gold]：[gold]生成[/gold][blue]本体[/blue]最左侧的球。\n[gold]激发[/gold]：抽一张牌。\n\n头顶的球会一起[gold]被动[/gold]与[gold]激发[/gold]。\n生成的球都是[red]初始版本[/red]。",
+    "MOREDEFECTORBS-DEFECT_ORB.smartDescription": "[gold]被动[/gold]：[gold]生成[/gold][blue]本体[/blue]最左侧的球。\n[gold]激发[/gold]：抽一张牌。\n\n头顶的球会一起[gold]被动[/gold]与[gold]激发[/gold]。\n生成的球都是[red]初始版本[/red]。",
+    "MOREDEFECTORBS-DEFECT_ORB.title": "故障机器球"
+
+}
