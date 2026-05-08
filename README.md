@@ -1,6 +1,6 @@
 # 更多充能球
 
-[发布页下载](https://github.com/QingTian-222/Sts2Mod_relicOrbit/releases/tag/v1.0)
+[发布页下载](https://github.com/QingTian-222/Sts2Mod_moreDefectOrbs/releases/tag/v1.1)
 
 ## 安装方法
 
@@ -10,6 +10,10 @@
 ## 版本适配
 
 本模组仅支持 0.103.0版本，不支持beta 0.105.0和手机版
+
+## 注意事项
+
+本仓库未上传游戏内的反编译文件，主要集中在角色场景动画中
 
 ## mod详情
 
